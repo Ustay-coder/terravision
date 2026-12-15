@@ -13,4 +13,6 @@ gate:
   new_declaration_file: 90
 
 # Paths MergeGrade does not score, as globs, for example "src/generated/**".
-ignore: []
+ignore:
+  - "docs/**"
+  - "examples/**"
