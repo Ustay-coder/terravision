@@ -710,3 +710,10 @@ When running TerraVision in Docker against Terragrunt projects:
 - Graphviz (for diagram rendering and cluster styling)
 - Terraform 1.x + python-hcl2 (for .tf parsing)
 - File-based intermediate state (JSON via --debug)
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in `.mergegrade/ai-rules.md` when you write or change Python in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
